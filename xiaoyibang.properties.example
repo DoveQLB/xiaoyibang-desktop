@@ -1,0 +1,5 @@
+# 校易帮本机数据库配置示例。复制为 xiaoyibang.properties 后按需修改。
+# 所有地址均指向本机回环地址，不配置任何远程服务器。
+xiaoyibang.db.url=jdbc:mysql://127.0.0.1:3306/xiaoyibang?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+xiaoyibang.db.user=campus
+xiaoyibang.db.password=CampusLoop_Dev_2026!

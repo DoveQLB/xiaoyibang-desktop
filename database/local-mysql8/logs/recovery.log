@@ -1,0 +1,4 @@
+﻿[2026-12-23 17:29:00] MySQL 8 is already running on 127.0.0.1:3306, and the campus account can query xiaoyibang.
+[2026-12-23 17:50:04] READY: MySQL 8 is running on 127.0.0.1:3306.
+[2026-12-23 17:50:04] Navicat: open the existing MySQL 8 connection; user campus, password CampusLoop_Dev_2026!, database xiaoyibang.
+[2026-12-23 19:19:24] MySQL 8 is already running on 127.0.0.1:3306, and the campus account can query xiaoyibang.

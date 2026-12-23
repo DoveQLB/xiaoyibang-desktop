@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.xiaoyibang.integration.CampusLifecycleTest
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.852 s -- in com.xiaoyibang.integration.CampusLifecycleTest

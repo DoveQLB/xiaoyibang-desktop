@@ -1,0 +1,4 @@
+2026-12-23T09:27:22.433369Z 0 [System] [MY-013169] [Server] D:\HuaweiMoveData\Users\31506\Desktop\OS\XiaoYiBang_Portable\mysql\bin\mysqld.exe (mysqld 8.0.45) initializing of server in progress as process 39416
+2026-12-23T09:27:22.467935Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-23T09:27:22.721596Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-12-23T09:27:24.377006Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
